@@ -7,6 +7,7 @@
 7. Servo motor
 8. BO motors
 9. Adafruit Motor driver shield
+10. HC-05 Bluetooth module
 
 Arduino Uno:
 • Microcontroller: ATmega328P
@@ -24,6 +25,7 @@ Arduino Uno:
 • Dimensions: 68.6 mm × 53.4 mm
 • Weight: 25 g
 
+ESP32:
 • Microcontroller: Tensilica Xtensa Dual-Core 32-bit LX6
 • Operating Voltage: 3.3V
 • Recommended Input Voltage (VIN): 5V to 12V
