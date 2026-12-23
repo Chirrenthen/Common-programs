@@ -46,10 +46,10 @@ UART - Universal Asynchronous Receiver-Transmitter
 
 
 Protocol	Purpose	                                 Wires (Minimum)	Duplex	               Architecture	                Speed
-I2C	        General chip-to-chip control & sensors	      2	              Half-duplex	Multi-master, Multi-slave	Slower (up to ~3.4 Mbps)
-SPI	        High-speed data & displays	              4+	      Full-duplex	Single master, Multi-slave	Fast (10–50+ Mbps)
+I2C	        General chip-to-chip control & sensors	      2	          Half-duplex	Multi-master, Multi-slave	Slower (up to ~3.4 Mbps)
+SPI	        High-speed data & displays	                  4+	     Full-duplex	Single master, Multi-slave	Fast (10–50+ Mbps)
 I2S	        Digital audio streaming	                      3	         Full-duplex / Stream	Single master, Single target	Sample-rate dependent
-UART            hardware communication device and protocol    4+         Full-duplex/Stream   
+UART        hardware communication device and protocol    4+         Full-duplex/Stream   
 
 Digital (0 -> 5v -- Arduino uno) (0 -> 3.3v -- esp32)
 Analog (0 -> 1023 -- Arduino uno) (0 -> 4095 -- esp32)
